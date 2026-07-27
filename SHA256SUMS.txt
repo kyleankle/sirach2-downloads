@@ -1,2 +1,2 @@
-1ebd80d11c9fd527ba60043e9fae5db9d9435da8b3cb9982a2dfe30641e25a25  Sirach2-0.20.1-Subscription-Windows-Portable-x64.exe
-bf2ec8fd6a3b81207610af83d4c9f31e3199b0d35c3a18398e17966fd30fb993  Sirach2-0.20.1-Subscription-Windows-Setup-x64.exe
+863f99c0b8bd6d288011025b10a204606d6fe7232b474be8f1710c21a00392d9  Sirach2-0.20.2-Subscription-Windows-Setup-x64.exe
+e1daa3480dd15b18274a40708bdb3773da22d3b38b9d67d8871b8d7222d8a385  Sirach2-0.20.2-Subscription-Windows-Portable-x64.exe
