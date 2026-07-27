@@ -1,0 +1,2 @@
+a9ddf8a514bc820616a43f1ffcb63e25a8a66b28bcdecde980e00e4887a7b673  Sirach2-0.20.0-Subscription-Windows-Portable-x64.exe
+e6eb0ad94af1d99c26d01ba81780fd2dbab5086d7cbf23da8e1f181a33728415  Sirach2-0.20.0-Subscription-Windows-Setup-x64.exe
